@@ -1,0 +1,81 @@
+{
+  "processo": {
+    "orgao": "Prefeitura Municipal Exemplo (Dados Fictícios para Teste)",
+    "municipio_uf": "Cidade Exemplo/UF",
+    "modalidade": "Concorrência Eletrônica nº 001/2026",
+    "numero_processo": "100/2026",
+    "lote_analisado": "Lote Único",
+    "natureza_objeto": "servicos_gerais",
+    "prazo_execucao": "30 (trinta) dias corridos da Ordem de Serviço",
+    "objeto": "Contratação de empresa especializada em Engenharia de Segurança e Medicina do Trabalho para elaboração de programas e laudos técnicos ocupacionais (PGR, PCMSO, LTCAT, LTIP e AET) para todas as unidades municipais.",
+    "data_auditoria": "01/12/2026",
+    "agente_contratacao": "NOME DO AGENTE DE CONTRATAÇÃO",
+    "cargo_portaria": "Agente de Contratação — Portaria nº 000/2026"
+  },
+  "fornecedor": {
+    "razao_social": "EMPRESA EXEMPLO LTDA (FICTÍCIA)",
+    "cnpj": "00.000.000/0001-00",
+    "regime_tributario": "Simples Nacional (Anexo III — Faixa Conservadora)",
+    "aliquota_tributaria_efetiva": 0.112
+  },
+  "diligencia": {
+    "data_convocacao": "01/12/2026 às 09h15",
+    "prazo_concedido": "02 (duas) horas úteis",
+    "resumo_resposta": "A licitante encaminhou proposta readequada com valores globais reduzidos e declaração genérica de que executará o objeto, sem apresentar planilha analítica compatível com o custo mínimo de equipe técnica, avaliações quantitativas, ARTs, deslocamentos presenciais e tributos obrigatórios."
+  },
+  "itens": [
+    {
+      "item": 1,
+      "descricao": "Elaboração de Pacote Completo de SST (PGR, PCMSO, LTCAT, LTIP e Ordens de Serviço) por unidade municipal",
+      "unidade": "SV",
+      "quantidade": 100,
+      "valor_unit_orcado": 6000.0,
+      "valor_unit_ofertado": 400.0,
+      "custo_min_unit_incompressivel": 2200.0
+    },
+    {
+      "item": 2,
+      "descricao": "Análise Ergonômica do Trabalho (AET — NR-17) por setor/posto de trabalho",
+      "unidade": "SV",
+      "quantidade": 50,
+      "valor_unit_orcado": 1000.0,
+      "valor_unit_ofertado": 100.0,
+      "custo_min_unit_incompressivel": 320.0
+    }
+  ],
+  "viabilidade_fisica": {
+    "volume_entregas": "100 pacotes completos de SST + 50 AETs (150 documentos técnicos)",
+    "prazo_dias": "30 dias corridos (~22 dias úteis)",
+    "horas_tecnicas_minimas": "1.200 horas técnicas (mínimo de 7 profissionais dedicados em tempo integral)",
+    "qtd_entregas_numerico": 150,
+    "diagnostico": "O valor médio ofertado de R$ 300,00 por documento técnico não cobre sequer as visitas presenciais in loco, calibração de equipamentos de higiene ocupacional, emissão de ART e honorários mínimos dos responsáveis técnicos (Engenheiro de Segurança e Médico do Trabalho) no prazo de 30 dias."
+  },
+  "inconsistencias_legais": [
+    {
+      "pilar": "Déficit Matemático Global",
+      "descricao": "Oferta de R$ 45.000,00 frente a orçamento de R$ 650.000,00 (desconto de 93,08%), gerando déficit operacional comprovado superior a R$ 196.000,00 mesmo sob custos diretos mínimos incompressíveis.",
+      "clausula_edital": "Itens 5.8 ('c' e 'e'), 5.10 e 5.14 do Edital",
+      "base_legal": "Art. 11, III e Art. 59, III e IV, Lei nº 14.133/2021; Art. 34, IN SEGES/ME nº 73/2022",
+      "impacto": "Desclassificação Obrigatória"
+    },
+    {
+      "pilar": "Falha no Ônus da Diligência",
+      "descricao": "Após convocação formal (Súmula 262/TCU), a licitante não comprovou custos de oportunidade, notas fiscais ou composição analítica que neutralizasse o déficit apurado.",
+      "clausula_edital": "Itens 5.10.1, 5.12 e 6.41 do Edital",
+      "base_legal": "Art. 59, IV e § 2º, Lei nº 14.133/2021; Súmula nº 262 do TCU",
+      "impacto": "Desclassificação Obrigatória"
+    },
+    {
+      "pilar": "Inviabilidade Física (Prazo × Equipe)",
+      "descricao": "O preço ofertado é incompatível com o dimensionamento mínimo de equipe habilitada (CREA/CRM) necessário para executar 150 documentos técnicos com vistorias presenciais em 30 dias corridos.",
+      "clausula_edital": "Termo de Referência — Prazos e Responsabilidade Técnica",
+      "base_legal": "Art. 11, I e Art. 59, II e III, Lei nº 14.133/2021",
+      "impacto": "Desclassificação Obrigatória"
+    }
+  ],
+  "encaminhamento_sancionatorio": {
+    "aplicavel": true,
+    "base_legal": "Art. 155, incisos IV e V, e Art. 156 da Lei nº 14.133/2021",
+    "motivo": "formulação de oferta manifestamente inexequível e descumprimento do dever de comprovação analítica na diligência"
+  }
+}
