@@ -118,6 +118,9 @@ Esta ferramenta é um **recurso aberto de apoio técnico e metodológico** para 
 
 ## 🤝 Contribuições e Autoria
 
-Idealizada por **Daniel Rocha** ([Daniel Rocha Licitações](https://github.com/danielrochams)) para fortalecer a integridade, a celeridade e a segurança jurídica das contratações públicas brasileiras.
+Idealizada por **Daniel Rocha** ([Daniel Rocha Licitações](https://danielrochalicitacoes.com.br) · [@danielrochams](https://github.com/danielrochams)) para fortalecer a integridade, a celeridade e a segurança jurídica das contratações públicas brasileiras.
+
+* 📖 **Leia o Guia Completo no Portal:** [Como Comprovar Inexequibilidade em Licitações (Lei nº 14.133/2021)](https://danielrochalicitacoes.com.br/2026/12/01/como-comprovar-inexequibilidade-em-licitacoes-lei-no-14-133-2021-guia-completo-ferramenta-gratuita-para-pregoeiros/)
+* 🎓 **Baixe a Aula Prática em PDF (10 slides):** [`docs/AULA_AUDITORIA_EXEQUIBILIDADE_B2G.pdf`](docs/AULA_AUDITORIA_EXEQUIBILIDADE_B2G.pdf)
 
 Pull Requests com novos modelos setoriais, acórdãos recentes do TCU e melhorias nos scripts são muito bem-vindos!
